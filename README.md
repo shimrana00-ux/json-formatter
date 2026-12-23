@@ -1,31 +1,27 @@
 # JSON Formatter
 
-A small, fast JSON tool that lives in a single HTML file. Paste in a blob of
-JSON and it comes back formatted with syntax highlighting, minified down to one
-line, or expanded into a collapsible tree you can click through.
-
-When the JSON is broken, it tells you the exact line and column where parsing
-failed and points at the offending character, which is usually all you need to
-spot the stray comma.
+A local-first JSON workbench from Eleanor Ridge. Format, minify, validate, sort, and explore JSON without uploading the content to a server.
 
 ## Features
 
-- Format with 2-space, 4-space, or tab indentation
-- Minify to a single line
-- Tree view with expandable objects and arrays
-- Validate-only mode with a summary (top-level type, key count, max depth)
-- Sort object keys A-Z recursively
-- Copy output or download it as a `.json` file
-- Remembers your last input in local storage
+- Format with 2-space, 4-space, or tab indentation.
+- Minify JSON into a compact single line.
+- Inspect nested objects and arrays in an expandable tree.
+- Validate without changing the source.
+- Sort object keys recursively.
+- Highlight strings, keys, numbers, booleans, and null values.
+- Report parse errors with line and column context.
+- Copy output or download a `.json` file.
+- Restore the last input from this browser's local storage.
 
-Everything runs locally in the browser. Nothing you paste is sent anywhere,
-which makes it safe for payloads with tokens or customer data in them.
+## Privacy and limitations
 
-## Run it
+Parsing and formatting happen in the browser; pasted JSON is not sent to an application server. The last input is stored in local storage on the current browser profile. Do not use a shared browser profile for sensitive payloads, and clear local browser data when appropriate. Clipboard access depends on browser permissions and a secure context.
 
-Open `index.html` in any modern browser. No build step, no dependencies.
-Press Ctrl/Cmd + Enter in the input box to format.
+## Run locally
+
+Open `index.html` in a modern browser. No build step or third-party dependencies are required. Press Ctrl/Cmd + Enter in the input area to format.
 
 ## License
 
-MIT - see [LICENSE](LICENSE).
+MIT — see [LICENSE](LICENSE).
